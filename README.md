@@ -20,11 +20,7 @@ You can directly download the dataset from here.
 - [Google Drive](coming soon...)
 - [Baidu Yun](https://pan.baidu.com/s/1_Ahx2ji8jpbQhDv78J97tA?pwd=1109)
 
-### Dataset Split
 
-To ensure temporal consistency and avoid data leakage, the dataset is split on a per-sequence basis. Specifically, each image sequence is divided into training, validation, and test subsets according to a predefined ratio.
-
-All frames within a sequence are partitioned proportionally, rather than randomly sampling images across different sequences. This strategy preserves the continuity and structural coherence of each sequence while preventing overlap between subsets.
 
 ## Code
 The implementation code is currently being organized and will be released publicly in the near future.
