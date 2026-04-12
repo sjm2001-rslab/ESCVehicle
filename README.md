@@ -14,6 +14,9 @@ A comprehensive drone-based vehicle detection dataset is essential for advancing
 ### Vehicle sample
 ![预览图](vehicle_sample.png)
 
+## 🔥 News
+- [2026/4/12] 🔥🔥🔥 We have uploaded data.json containing the default dataset split for reference.
+
 ## Data download
 You can directly download the dataset from here.
 
