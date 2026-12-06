@@ -15,12 +15,13 @@ A comprehensive drone-based vehicle detection dataset is essential for advancing
 ![预览图](vehicle_sample.png)
 
 ## 🔥 News
+- [2026/12/6] 🔥🔥🔥 We have uploaded the dataset to Google Drive.
 - [2026/4/12] 🔥🔥🔥 We have uploaded data.json containing the default dataset split for reference.
 
 ## Data download
 You can directly download the dataset from here.
 
-- [Google Drive](coming soon...)
+- [Google Drive](https://drive.google.com/file/d/1hdxPcXd5nZF6I2IVUAX7guOxTSWB25Nf/view?usp=sharing)
 - [Baidu Yun](https://pan.baidu.com/s/1_Ahx2ji8jpbQhDv78J97tA?pwd=1109)
 
 
